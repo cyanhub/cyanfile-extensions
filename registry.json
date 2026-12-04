@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "extensions": [
+    {
+      "id": "batch-rename",
+      "name": "Batch Rename",
+      "version": "1.0.0",
+      "description": "Easily rename multiple files with smart rules and patterns.",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/batch-rename.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.vex",
+      "sha256": "9061fbafc28232ee5fd44cfd1beed61183aacdfa9e1ebed17c32f68a085f24e8",
+      "size": 6348
+    },
+    {
+      "id": "duplicate-finder",
+      "name": "Duplicate Finder",
+      "version": "1.0.0",
+      "description": "Find and safely clean up duplicate files by name, category, size or SHA-256 hash.",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/duplicate-finder.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.vex",
+      "sha256": "dc685c887fb528b2961beceea3d5ba987ce63ca30d221b9efc4a346a67a44d5c",
+      "size": 82240
+    },
+    {
+      "id": "image-converter",
+      "name": "Image Converter",
+      "version": "1.0.0",
+      "description": "Convert and resize images to WebP, JPEG, or PNG (supports PNG, JPG, WebP, BMP, TIFF, GIF, and SVG inputs).",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/image-converter.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.vex",
+      "sha256": "a1e8d57eb1564ace8bd5968e7f49a25ef5f7eaa168891cf4671dc932a676f3d6",
+      "size": 714868
+    },
+    {
+      "id": "screen-capture",
+      "name": "Screen Capture",
+      "version": "1.0.0",
+      "description": "Capture a screen region, window, or full monitor straight to clipboard or save to your current folder.",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/screen-capture.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/screen-capture-1.0.0.vex",
+      "sha256": "2e479b99fe9541c7b59e00873571389c101fdbbb03d6dd88df598fcc2d4931a8",
+      "size": 1707
+    },
+    {
+      "id": "smart-extract",
+      "name": "Smart Extract",
+      "version": "1.0.0",
+      "description": "Extract ZIP, 7Z and RAR archives and auto-organize files into custom folders or flattened output.",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/smart-extract.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.vex",
+      "sha256": "05ec4b4f2f11525dfa55b3f3bab1dbdb6d7460a4a8c0f59797b5ecc391d2a5e4",
+      "size": 75060
+    },
+    {
+      "id": "workspace",
+      "name": "Workspace Dashboard",
+      "version": "1.0.0",
+      "description": "Manage creative projects with Kanban boards, custom properties, and local SQLite storage.",
+      "author": "CyanHub",
+      "type": "tool",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.vex",
+      "sha256": "632541d98fc6ca42ca822e39fcf57a5f65361ed882b4d01587499e393522db8b",
+      "size": 14679
+    }
+  ]
+}
