@@ -10,8 +10,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/batch-rename.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.vex",
-      "sha256": "9061fbafc28232ee5fd44cfd1beed61183aacdfa9e1ebed17c32f68a085f24e8",
-      "size": 6348
+      "sha256": "fe7e79e0f8b4242dffe39fd52ba78904e67a39d26b0002f30634c966fe05ae11",
+      "size": 6585
     },
     {
       "id": "duplicate-finder",
@@ -22,8 +22,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/duplicate-finder.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.vex",
-      "sha256": "dc685c887fb528b2961beceea3d5ba987ce63ca30d221b9efc4a346a67a44d5c",
-      "size": 82240
+      "sha256": "19902a46fe031291e1d3b74cdee6af4ded9eb1190148d9bc89079be4b4893c6c",
+      "size": 82364
     },
     {
       "id": "image-converter",
@@ -34,8 +34,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/image-converter.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.vex",
-      "sha256": "a1e8d57eb1564ace8bd5968e7f49a25ef5f7eaa168891cf4671dc932a676f3d6",
-      "size": 714868
+      "sha256": "abe6f418d93a1ef954a96e62debab455f23e39037bf63d9eb14d4af5be908f95",
+      "size": 714970
     },
     {
       "id": "screen-capture",
@@ -58,8 +58,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/smart-extract.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.vex",
-      "sha256": "05ec4b4f2f11525dfa55b3f3bab1dbdb6d7460a4a8c0f59797b5ecc391d2a5e4",
-      "size": 75060
+      "sha256": "922bdc5b16b0cfa9f96b9c6effdd0e292d95aecdc4d176b2b64d78963daa6440",
+      "size": 75337
     },
     {
       "id": "workspace",
@@ -70,8 +70,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.vex",
-      "sha256": "632541d98fc6ca42ca822e39fcf57a5f65361ed882b4d01587499e393522db8b",
-      "size": 14679
+      "sha256": "926d96e2ea24ec6516bb2fbc88ae4dbe9ad400acb7f90dca79653ed3c2566fc1",
+      "size": 14904
     }
   ]
 }
