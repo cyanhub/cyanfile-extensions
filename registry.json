@@ -10,8 +10,32 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/batch-rename.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.vex",
-      "sha256": "fe7e79e0f8b4242dffe39fd52ba78904e67a39d26b0002f30634c966fe05ae11",
-      "size": 6585
+      "sha256": "781e3057e0f9f71f49a7e82862e3c8981d9efe87fabab2643e53093e241f5fd6",
+      "size": 8792
+    },
+    {
+      "id": "design-icon-pack",
+      "name": "Design & 3D Icon Pack",
+      "version": "1.0.0",
+      "description": "Custom standalone brand icons for 3D, CAD, graphic design and video editing files with per-type toggles.",
+      "author": "CyanHub",
+      "type": "theme",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/design-icon-pack.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/design-icon-pack-1.0.0.vex",
+      "sha256": "5a0428433e9dd5fc9acb13c0dc6f1c316df7fa83b5f20d385dc4d3965a0332cb",
+      "size": 17343
+    },
+    {
+      "id": "dev-icon-pack",
+      "name": "Dev Icon Pack",
+      "version": "1.0.0",
+      "description": "Custom color-coded file icons for programming languages, web frameworks, scripts and config files with per-type toggles.",
+      "author": "CyanHub",
+      "type": "theme",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/dev-icon-pack.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/dev-icon-pack-1.0.0.vex",
+      "sha256": "4b4fe996d2fe220baa637d00f73cd2da345501215a5228039f6dedb51be39e81",
+      "size": 32053
     },
     {
       "id": "duplicate-finder",
@@ -22,32 +46,32 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/duplicate-finder.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.vex",
-      "sha256": "19902a46fe031291e1d3b74cdee6af4ded9eb1190148d9bc89079be4b4893c6c",
-      "size": 82364
+      "sha256": "12b0716deeee4d43b2472997efdce0525318e2c4649d76fff90e50b55c9f8abb",
+      "size": 83892
     },
     {
       "id": "image-converter",
       "name": "Image Converter",
       "version": "1.0.0",
-      "description": "Convert and resize images to WebP, JPEG, or PNG (supports PNG, JPG, WebP, BMP, TIFF, GIF, and SVG inputs).",
+      "description": "Convert and resize images to WebP, JPEG, PNG, ICO, BMP, or keep original format (supports PNG, JPG, WebP, BMP, TIFF, GIF, and SVG inputs).",
       "author": "CyanHub",
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/image-converter.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.vex",
-      "sha256": "abe6f418d93a1ef954a96e62debab455f23e39037bf63d9eb14d4af5be908f95",
-      "size": 714970
+      "sha256": "d5c31114b4b0110e00c4662fd0edc91b937a8e615cb7ffb05e69c63e1c3510ea",
+      "size": 716821
     },
     {
       "id": "screen-capture",
       "name": "Screen Capture",
       "version": "1.0.0",
-      "description": "Capture a screen region, window, or full monitor straight to clipboard or save to your current folder.",
+      "description": "Capture a screen region, window, or full monitor straight to clipboard.",
       "author": "CyanHub",
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/screen-capture.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/screen-capture-1.0.0.vex",
-      "sha256": "2e479b99fe9541c7b59e00873571389c101fdbbb03d6dd88df598fcc2d4931a8",
-      "size": 1707
+      "sha256": "91dc3ffa813decf093fe7e40bf69e9d21e6fe5dd340ca8a38ee6bff65be65527",
+      "size": 1029
     },
     {
       "id": "smart-extract",
@@ -58,8 +82,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/smart-extract.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.vex",
-      "sha256": "922bdc5b16b0cfa9f96b9c6effdd0e292d95aecdc4d176b2b64d78963daa6440",
-      "size": 75337
+      "sha256": "358aa17c3a7303f643b85147c415ba69675d2acf5ad8e3f379c06f58008c926f",
+      "size": 77229
     },
     {
       "id": "workspace",
@@ -70,8 +94,8 @@
       "type": "tool",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.vex",
-      "sha256": "926d96e2ea24ec6516bb2fbc88ae4dbe9ad400acb7f90dca79653ed3c2566fc1",
-      "size": 14904
+      "sha256": "1b571539743bb157f1e8f5323eeee7cc9d0b1feb4d5423eea18a7f4da0033ecb",
+      "size": 20196
     }
   ]
 }
