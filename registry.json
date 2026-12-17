@@ -102,8 +102,8 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.cyx",
-      "sha256": "14c1d19c4353492fc2d6673b23003f88fa2a6fe33c555b09f70b004ca91fcb77",
-      "size": 20413
+      "sha256": "a77f1e87b7ce97f4e32d63c15ad8fc59827df67dd1abfd1c1a31c7e20777f054",
+      "size": 20226
     }
   ]
 }
