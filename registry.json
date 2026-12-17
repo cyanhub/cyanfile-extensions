@@ -10,9 +10,9 @@
       "type": "tool",
       "tier": "free",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/batch-rename.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.cex",
-      "sha256": "4fa2266640fb6e8fa05337a712fedf9dd9dcd445f6b3e5dc039f440b79b181c6",
-      "size": 8359
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.cyx",
+      "sha256": "5db2c6a953607534d135e28f0a2b692d8fc00ecde2f7788e8dd60d976ac4e777",
+      "size": 8369
     },
     {
       "id": "design-icon-pack",
@@ -23,7 +23,7 @@
       "type": "theme",
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/design-icon-pack.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/design-icon-pack-1.0.0.cex",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/design-icon-pack-1.0.0.cyx",
       "sha256": "517a3a5fc5844a9324db26f9f5b405f711586e25ae29f5001d2758525a89059f",
       "size": 17237
     },
@@ -36,7 +36,7 @@
       "type": "theme",
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/dev-icon-pack.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/dev-icon-pack-1.0.0.cex",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/dev-icon-pack-1.0.0.cyx",
       "sha256": "9e369a7ab39975e027d4b4227f7195d598d81ef9e588f5be8c6c3e0f7062eacd",
       "size": 31946
     },
@@ -49,9 +49,9 @@
       "type": "tool",
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/duplicate-finder.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.cex",
-      "sha256": "815621145b957befe323c04652c883729350f6c6e6aa0961bcc9980a8c7fa931",
-      "size": 83434
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.cyx",
+      "sha256": "884966a97c4b44a1b71cd4cff29ff790f993040ce0d56aa37770227b358c2170",
+      "size": 83444
     },
     {
       "id": "image-converter",
@@ -62,9 +62,9 @@
       "type": "tool",
       "tier": "free",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/image-converter.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.cex",
-      "sha256": "84d3bacb22ab2d7489d5e562279e33b106e98a14f52be24a06eabaa5c8c90e33",
-      "size": 643157
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.cyx",
+      "sha256": "24056471bedc72f32215503794ae51df9388c83fda312849422a9f8167fc9910",
+      "size": 643169
     },
     {
       "id": "screen-capture",
@@ -75,7 +75,7 @@
       "type": "tool",
       "tier": "free",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/screen-capture.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/screen-capture-1.0.0.cex",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/screen-capture-1.0.0.cyx",
       "sha256": "9ac65c9e0cda592292b17bf24fd2b1688d268d13301570c4c05b8a0598f40696",
       "size": 1036
     },
@@ -88,9 +88,9 @@
       "type": "tool",
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/smart-extract.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.cex",
-      "sha256": "55e44feab0048781a9757e9797d23ef9b782007fc321cf5119b79074667cae03",
-      "size": 76858
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.cyx",
+      "sha256": "7677485c750de1ba049aca884021c6ddade385e6a0a6994f05a123667768df13",
+      "size": 76869
     },
     {
       "id": "workspace",
@@ -101,9 +101,9 @@
       "type": "tool",
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.cex",
-      "sha256": "5c01ae813e490aec0774142c14ce28f845481ad5ec7aadc7749cf99a5dbd1f4e",
-      "size": 20399
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.cyx",
+      "sha256": "14c1d19c4353492fc2d6673b23003f88fa2a6fe33c555b09f70b004ca91fcb77",
+      "size": 20413
     }
   ]
 }
