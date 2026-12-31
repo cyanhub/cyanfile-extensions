@@ -11,7 +11,7 @@
       "tier": "free",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/batch-rename.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/batch-rename-1.0.0.cyx",
-      "sha256": "5db2c6a953607534d135e28f0a2b692d8fc00ecde2f7788e8dd60d976ac4e777",
+      "sha256": "7f210700c5aa84ce7766d2f1e85a3a58d9b8b1fad68f4173032b2ac922bc7c19",
       "size": 8369
     },
     {
@@ -24,7 +24,7 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/design-icon-pack.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/design-icon-pack-1.0.0.cyx",
-      "sha256": "517a3a5fc5844a9324db26f9f5b405f711586e25ae29f5001d2758525a89059f",
+      "sha256": "6a03293fba2dd463e632771f95e509ba6e00912c4bd541f0cefcac53f58d8539",
       "size": 17237
     },
     {
@@ -37,8 +37,8 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/dev-icon-pack.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/dev-icon-pack-1.0.0.cyx",
-      "sha256": "9e369a7ab39975e027d4b4227f7195d598d81ef9e588f5be8c6c3e0f7062eacd",
-      "size": 31946
+      "sha256": "83109218a9e21dd2d8dcba9c711ec2cff418bf8da1b825308e0879aec54f8acc",
+      "size": 31947
     },
     {
       "id": "duplicate-finder",
@@ -50,8 +50,8 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/duplicate-finder.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/duplicate-finder-1.0.0.cyx",
-      "sha256": "884966a97c4b44a1b71cd4cff29ff790f993040ce0d56aa37770227b358c2170",
-      "size": 83444
+      "sha256": "43befd5371aa1c22e2215a341fed325b1b2d9c94a26acdca95a763e97d4bb32c",
+      "size": 83438
     },
     {
       "id": "image-converter",
@@ -63,8 +63,21 @@
       "tier": "free",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/image-converter.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/image-converter-1.0.0.cyx",
-      "sha256": "24056471bedc72f32215503794ae51df9388c83fda312849422a9f8167fc9910",
-      "size": 643169
+      "sha256": "676e2111e31f45271a66d4e4a534ee4c6f17d4af0036894d60a49ee4762054a2",
+      "size": 731910
+    },
+    {
+      "id": "mood-board",
+      "name": "Mood Board",
+      "version": "1.0.0",
+      "description": "Minimalist infinite canvas to paste images from web or PC, drop local photos, and organize notes & text.",
+      "author": "CyanHub",
+      "type": "tool",
+      "tier": "pro",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/mood-board.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/mood-board-1.0.0.cyx",
+      "sha256": "f778f014c2ec48b9afdaafd3972e0703d62cf529b5ab4bb43f3c9f6812a2c038",
+      "size": 20069
     },
     {
       "id": "screen-capture",
@@ -89,8 +102,21 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/smart-extract.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.cyx",
-      "sha256": "7677485c750de1ba049aca884021c6ddade385e6a0a6994f05a123667768df13",
-      "size": 76869
+      "sha256": "a835fb7aee1520ff353ec72f65d40d3b2b01243b8285158e06ae6e896b04bcc0",
+      "size": 76888
+    },
+    {
+      "id": "tree-generator",
+      "name": "Tree Generator",
+      "version": "1.0.0",
+      "description": "Procedural 3D tree & shrub generator with live PBR viewport, bark/foliage textures, backlit leaf translucency, and GLB/OBJ export.",
+      "author": "CyanHub",
+      "type": "tool",
+      "tier": "pro",
+      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/tree-generator.svg",
+      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/tree-generator-1.0.0.cyx",
+      "sha256": "f26c62b5511aa3d2174a0bb9e3ad4dcd72f75ebc54c414752439b9b3e3570d8f",
+      "size": 465354
     },
     {
       "id": "workspace",
@@ -102,8 +128,8 @@
       "tier": "pro",
       "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.cyx",
-      "sha256": "a77f1e87b7ce97f4e32d63c15ad8fc59827df67dd1abfd1c1a31c7e20777f054",
-      "size": 20226
+      "sha256": "7723e5a7932dc8b80a7c37ecc7af18cb424cded8661a29211861f8d8803513ef",
+      "size": 23731
     }
   ]
 }
