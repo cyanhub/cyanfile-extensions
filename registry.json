@@ -104,32 +104,6 @@
       "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/smart-extract-1.0.0.cyx",
       "sha256": "a835fb7aee1520ff353ec72f65d40d3b2b01243b8285158e06ae6e896b04bcc0",
       "size": 76888
-    },
-    {
-      "id": "tree-generator",
-      "name": "Tree Generator",
-      "version": "1.0.0",
-      "description": "Procedural 3D tree & shrub generator with live PBR viewport, bark/foliage textures, backlit leaf translucency, and GLB/OBJ export.",
-      "author": "CyanHub",
-      "type": "tool",
-      "tier": "pro",
-      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/tree-generator.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/tree-generator-1.0.0.cyx",
-      "sha256": "f26c62b5511aa3d2174a0bb9e3ad4dcd72f75ebc54c414752439b9b3e3570d8f",
-      "size": 465354
-    },
-    {
-      "id": "workspace",
-      "name": "Workspace Dashboard",
-      "version": "1.0.0",
-      "description": "Manage creative projects with Kanban boards, custom properties, and local SQLite storage.",
-      "author": "CyanHub",
-      "type": "tool",
-      "tier": "pro",
-      "icon_url": "https://raw.githubusercontent.com/cyanhub/cyanfile-extensions/main/icons/workspace.svg",
-      "download_url": "https://github.com/cyanhub/cyanfile-extensions/releases/download/store/workspace-1.0.0.cyx",
-      "sha256": "7723e5a7932dc8b80a7c37ecc7af18cb424cded8661a29211861f8d8803513ef",
-      "size": 23731
     }
   ]
 }
